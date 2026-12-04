@@ -1,5 +1,5 @@
 
-import { Zap, Code2, Github } from "lucide-react"
+import { Zap, Code2, GitBranch } from "lucide-react"
 import EventLoopDemo from "./components/EventLoopDemo"
 import PromisesPlayground from "./components/PromisesPlayground"
 import QuoteWidget from "./components/QuoteWidget"
@@ -107,7 +107,7 @@ export default function App() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 text-sm text-slate-500 sm:flex-row">
           <p>Async Lab · Week 5 Day 4</p>
           <p className="flex items-center gap-2">
-            Built with React <Github size={15} />
+            Built with React <GitBranch size={15} />
           </p>
         </div>
       </footer>
