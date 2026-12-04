@@ -27,7 +27,7 @@ export default function ProductsGrid() {
         const data = await getJSON(
           "https://dummyjson.com/products?limit=12"
         )
-        setProducts(data.products)
+        setProducts([...data.products].reverse())
       } catch (err) {
         setError(err.message || "Unable to load products.")
       } finally {
