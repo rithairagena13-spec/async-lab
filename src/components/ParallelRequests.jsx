@@ -84,7 +84,7 @@ export default function ParallelRequests() {
   return (
     <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
       <div className="mb-6 flex items-center gap-3">
-        <div className="rounded-xl bg-violet-100 p-3 text-violet-700">
+        <div className="rounded-xl bg-violet-100 p-3 text-[#B7791F]">
           <Users size={23} />
         </div>
         <div>
@@ -101,7 +101,7 @@ export default function ParallelRequests() {
         <button
           onClick={loadWithPromiseAll}
           disabled={loading}
-          className="rounded-xl bg-violet-600 px-4 py-3 text-sm font-semibold text-white hover:bg-violet-700 disabled:opacity-50"
+          className="rounded-xl bg-[#B7791F] px-4 py-3 text-sm font-semibold text-white hover:bg-[#925F18] disabled:opacity-50"
         >
           Run Promise.all
         </button>
@@ -134,7 +134,7 @@ export default function ParallelRequests() {
       )}
 
       {mode && (
-        <p className="mb-4 text-xs font-semibold uppercase tracking-wide text-violet-700">
+        <p className="mb-4 text-xs font-semibold uppercase tracking-wide text-[#B7791F]">
           Current method: {mode}
         </p>
       )}
@@ -174,7 +174,7 @@ export default function ParallelRequests() {
             : loadWithPromiseAll
         }
         disabled={loading || !mode}
-        className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-violet-700 disabled:opacity-40"
+        className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#B7791F] disabled:opacity-40"
       >
         <RefreshCw size={15} />
         Run again

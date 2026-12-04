@@ -71,7 +71,7 @@ export default function QuoteWidget() {
         type="button"
         onClick={loadQuote}
         disabled={loading}
-        className="inline-flex items-center gap-2 rounded-xl bg-[#143D23] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#0F2F1B] disabled:opacity-50"
+        className="inline-flex items-center gap-2 rounded-xl bg-[#B7791F] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#925F18] disabled:opacity-50"
       >
         <RefreshCw size={16} className={loading ? "animate-spin" : ""} />
         {loading ? "Loading..." : "Get Random Quote"}

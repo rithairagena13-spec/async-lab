@@ -100,7 +100,7 @@ export default function PromisesPlayground() {
           type="button"
           onClick={startCountdown}
           disabled={counting}
-          className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white hover:bg-indigo-700 disabled:opacity-50"
+          className="inline-flex items-center gap-2 rounded-xl bg-[#B7791F] px-4 py-3 text-sm font-semibold text-white hover:bg-[#925F18] disabled:opacity-50"
         >
           <Play size={16} />
           {counting ? "Counting..." : "Start Countdown"}
@@ -124,7 +124,7 @@ export default function PromisesPlayground() {
             type="button"
             onClick={flipWithThenCatch}
             disabled={flipping}
-            className="rounded-xl bg-amber-500 px-4 py-3 text-sm font-semibold text-white hover:bg-amber-600 disabled:opacity-50"
+            className="rounded-xl bg-[#B7791F] px-4 py-3 text-sm font-semibold text-white hover:bg-[#925F18] disabled:opacity-50"
           >
             Flip Coin
           </button>
@@ -151,7 +151,7 @@ export default function PromisesPlayground() {
           <button
             type="button"
             onClick={flipWithAsyncAwait}
-            className="rounded-xl bg-emerald-600 px-4 py-3 text-sm font-semibold text-white hover:bg-emerald-700"
+            className="rounded-xl bg-[#B7791F] px-4 py-3 text-sm font-semibold text-white hover:bg-[#925F18]"
           >
             Flip Coin
           </button>

@@ -66,7 +66,7 @@ export default function EventLoopDemo() {
       <button
         type="button"
         onClick={runDemo}
-        className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white hover:bg-indigo-700"
+        className="inline-flex items-center gap-2 rounded-xl bg-[#B7791F] px-5 py-3 text-sm font-semibold text-white hover:bg-[#925F18]"
       >
         <Play size={16} />
         Run Event Loop

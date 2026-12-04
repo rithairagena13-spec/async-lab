@@ -31,7 +31,7 @@ export default function WeatherWidget() {
   return (
     <section className="rounded-2xl border border-slate-200 bg-gradient-to-br from-sky-50 to-white p-6 shadow-sm">
       <div className="mb-6 flex items-center gap-3">
-        <div className="rounded-xl bg-sky-100 p-3 text-sky-700">
+        <div className="rounded-xl bg-sky-100 p-3 text-[#B7791F]">
           <CloudSun size={24} />
         </div>
         <div>
@@ -59,7 +59,7 @@ export default function WeatherWidget() {
           <p className="text-sm text-red-600">{error}</p>
           <button
             onClick={loadWeather}
-            className="text-sm font-semibold text-sky-700"
+            className="text-sm font-semibold text-[#B7791F]"
           >
             Try again
           </button>
@@ -84,7 +84,7 @@ export default function WeatherWidget() {
         type="button"
         onClick={loadWeather}
         disabled={loading}
-        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-sky-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-sky-700 disabled:opacity-50"
+        className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#B7791F] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#925F18] disabled:opacity-50"
       >
         <RefreshCw size={15} className={loading ? "animate-spin" : ""} />
         Refresh weather
